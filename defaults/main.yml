@@ -49,7 +49,6 @@ var_sshd_set_keepalive: '1'
 sshd_idle_timeout_value: '900'
 var_accounts_passwords_pam_faillock_dir: /var/log/faillock
 var_auditd_max_log_file_action: rotate
-DISA_STIG_RHEL_09_171011: true
 DISA_STIG_RHEL_09_211020: true
 DISA_STIG_RHEL_09_212025: true
 DISA_STIG_RHEL_09_212030: true
@@ -89,6 +88,7 @@ DISA_STIG_RHEL_09_254040: true
 DISA_STIG_RHEL_09_255095: true
 DISA_STIG_RHEL_09_255100: true
 DISA_STIG_RHEL_09_271010: true
+DISA_STIG_RHEL_09_271011: true
 DISA_STIG_RHEL_09_271015: true
 DISA_STIG_RHEL_09_271020: true
 DISA_STIG_RHEL_09_271025: true
